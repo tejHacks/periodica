@@ -14,6 +14,7 @@
     },
     "android": {
       "package": "com.olateju.periodica",
+      "allowBackup": false,
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/icon.png",
         "backgroundColor": "#0A0E1F"
